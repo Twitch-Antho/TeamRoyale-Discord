@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://scout-fan-moves-operated.trycloudflare.com"
+  apiUrl: "https://notre-fold-reunion-wellington.trycloudflare.com"
 };
