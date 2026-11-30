@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://notre-fold-reunion-wellington.trycloudflare.com"
+  apiUrl: "https://passion-excitement-brook-objectives.trycloudflare.com"
 };
