@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://copyrights-challenges-phys-frozen.trycloudflare.com"
+  apiUrl: "https://cardiff-markers-seat-gcc.trycloudflare.com"
 };
