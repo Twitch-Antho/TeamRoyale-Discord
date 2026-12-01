@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://passion-excitement-brook-objectives.trycloudflare.com"
+  apiUrl: "https://copyrights-challenges-phys-frozen.trycloudflare.com"
 };
