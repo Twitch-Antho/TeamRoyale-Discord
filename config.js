@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://kilometers-xbox-misc-controls.trycloudflare.com"
+  apiUrl: "https://obviously-critics-handy-marriage.trycloudflare.com"
 };
