@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://cardiff-markers-seat-gcc.trycloudflare.com"
+  apiUrl: "https://itunes-circulation-font-belfast.trycloudflare.com"
 };
