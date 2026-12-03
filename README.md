@@ -1,4 +1,4 @@
-# TeamRoyale — Site officiel du bot Discord
+# TeamRoyale — Site officiel du Bot Discord
 
 <div align="center">
 
@@ -44,9 +44,4 @@ L’objectif est d’offrir aux membres de la communauté une expérience simple
 
 Un navigateur web moderne suffit pour consulter le site. Aucun prérequis particulier n’est nécessaire.
 
-### Étapes
-
-1. **Cloner le dépôt**
-
-```bash
-git clone https://github.com/Twitch-Antho/TeamRoyale-Discord.git
+### Classement
