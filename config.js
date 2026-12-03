@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://alloy-robot-references-possession.trycloudflare.com"
+  scoresUrl: "https://raw.githubusercontent.com/Twitch-Antho/TeamRoyale-Discord/leaderboard-data/scores.json"
 };

@@ -1,6 +1,7 @@
 (() => {
   const config = window.LEADERBOARD_CONFIG || {};
   const apiUrl = String(config.apiUrl || "").replace(/\/+$/, "");
+  const scoresUrl = String(config.scoresUrl || "");
   const ranking = document.getElementById("ranking");
   const status = document.getElementById("status");
   const periodLabel = document.getElementById("period-label");
@@ -66,10 +67,38 @@
     memberCount.textContent = "";
   }
 
+  function scoresFromSnapshot(snapshot, key) {
+    const members = Array.isArray(snapshot.members) ? snapshot.members : [];
+    return members
+      .map(member => {
+        let milliseconds = 0;
+        for (const [monthKey, duration] of Object.entries(member.months || {})) {
+          const matches = period === "month" ? monthKey === key : monthKey.startsWith(`${key}-`);
+          if (matches) milliseconds += Number(duration) || 0;
+        }
+        return { displayName: member.displayName || "Membre", milliseconds };
+      })
+      .filter(score => score.milliseconds > 0)
+      .sort((a, b) =>
+        b.milliseconds - a.milliseconds || a.displayName.localeCompare(b.displayName, "fr")
+      );
+  }
+
+  function formatUpdatedAt(isoDate) {
+    const date = new Date(isoDate);
+    if (Number.isNaN(date.getTime())) return "";
+    return ` · mis à jour à ${new Intl.DateTimeFormat("fr-FR", {
+      hour: "2-digit",
+      minute: "2-digit",
+      timeZone: "Europe/Paris"
+    }).format(date)}`;
+  }
+
   function renderScores(data) {
     const scores = Array.isArray(data.scores) ? data.scores : [];
     periodLabel.textContent = formatPeriod(data.key);
-    memberCount.textContent = `${scores.length} ${scores.length === 1 ? "membre" : "membres"}`;
+    memberCount.textContent = `${scores.length} ${scores.length === 1 ? "membre" : "membres"}` +
+      (data.generatedAt ? formatUpdatedAt(data.generatedAt) : "");
     status.classList.add("is-hidden");
     ranking.replaceChildren();
 
@@ -116,8 +145,8 @@
     const key = getKey();
     periodLabel.textContent = key ? formatPeriod(key) : "Période invalide";
 
-    if (!apiUrl) {
-      showStatus("Configure l’URL HTTPS de l’API du bot dans docs/config.js pour afficher les scores.", true);
+    if (!scoresUrl && !apiUrl) {
+      showStatus("Configure scoresUrl dans config.js pour afficher les scores.", true);
       return;
     }
     if (!key || (period === "month" && !/^\d{4}-(0[1-9]|1[0-2])$/.test(key)) ||
@@ -128,6 +157,18 @@
 
     showStatus("Chargement du classement…");
     try {
+      if (scoresUrl) {
+        const url = new URL(scoresUrl);
+        url.searchParams.set("t", String(Date.now()));
+        const response = await fetch(url, { cache: "no-store" });
+        if (!response.ok) throw new Error(`le fichier des scores a répondu avec le code ${response.status}.`);
+        const snapshot = await response.json();
+        if (currentRequest === requestNumber) {
+          renderScores({ key, scores: scoresFromSnapshot(snapshot, key), generatedAt: snapshot.generatedAt });
+        }
+        return;
+      }
+
       const url = new URL(`${apiUrl}/api/leaderboard`);
       url.searchParams.set("period", period);
       url.searchParams.set("key", key);
