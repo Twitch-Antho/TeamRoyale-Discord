@@ -1,3 +1,3 @@
 window.LEADERBOARD_CONFIG = {
-  apiUrl: "https://obviously-critics-handy-marriage.trycloudflare.com"
+  apiUrl: "https://alloy-robot-references-possession.trycloudflare.com"
 };
