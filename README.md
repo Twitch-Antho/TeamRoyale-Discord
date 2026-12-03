@@ -1,4 +1,4 @@
-# TeamRoyale — Site officiel du Bot Discord
+# Team-Royale — Site officiel du Bot Discord
 
 <div align="center">
 
@@ -46,7 +46,7 @@ Un navigateur web moderne suffit pour consulter le site. Aucun prérequis partic
 
 ### Classement
 
-## Le classement TeamRoyale
+## Le classement Team-Royale
 
 Le classement a pour objectif de mettre en lumière la participation des membres et de faire vivre la communauté au quotidien. Il transforme l’activité sur le serveur en un défi convivial, où chacun peut suivre sa progression et se mesurer aux autres dans un esprit de fair-play.
 
@@ -58,6 +58,6 @@ L’objectif n’est pas seulement d’être premier : c’est aussi de renforce
 
 ### 🛸 Classement Among Us — prévu fin décembre
 
-Un nouveau classement dédié à **Among Us** est prévu pour la fin du mois de décembre. Il permettra de mettre en avant les membres qui participent aux parties et d’ajouter une nouvelle façon de se challenger au sein de TeamRoyale.
+Un nouveau classement dédié à **Among Us** est prévu pour la fin du mois de décembre. Il permettra de mettre en avant les membres qui participent aux parties et d’ajouter une nouvelle façon de se challenger au sein de Team Royale.
 
 Plus d’informations sur son fonctionnement seront communiquées à l’approche de son lancement. En attendant, préparez-vous à rejoindre les parties et à tenter de grimper dans le classement !
