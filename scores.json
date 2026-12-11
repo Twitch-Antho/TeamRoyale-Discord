@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:36:53.107Z",
+  "generatedAt": "2026-12-11T09:36:54.320Z",
   "timezone": "Europe/Paris",
   "members": [
     {
@@ -231,6 +231,12 @@
       "displayName": "NotOpal",
       "months": {
         "2026-12": 2898667
+      }
+    },
+    {
+      "displayName": "Oups",
+      "months": {
+        "2026-12": 295850
       }
     },
     {
