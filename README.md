@@ -56,8 +56,8 @@ Le classement vocal valorise le temps passé avec la communauté dans les salons
 
 L’objectif n’est pas seulement d’être premier : c’est aussi de renforcer les liens entre les membres et de rendre l’activité communautaire plus visible et motivante.
 
-### 🛸 Classement Among Us — prévu fin décembre
+### 🛸 Classement Among Us — prévu le 2 janvier
 
-Un nouveau classement dédié à **Among Us** est prévu pour la fin du mois de décembre. Il permettra de mettre en avant les membres qui participent aux parties et d’ajouter une nouvelle façon de se challenger au sein de Team Royale.
+Un nouveau classement dédié à **Among Us** est prévu pour le 2 janvier. Il permettra de mettre en avant les membres qui participent aux parties et d’ajouter une nouvelle façon de se challenger au sein de Team Royale.
 
 Plus d’informations sur son fonctionnement seront communiquées à l’approche de son lancement. En attendant, préparez-vous à rejoindre les parties et à tenter de grimper dans le classement !
