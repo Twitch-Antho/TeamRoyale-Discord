@@ -4,10 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#10131c">
-    <meta name="description" content="Le classement Among Us de Team Royale arrive bientôt. En développement, ouverture prévue le 2 janvier.">
+    <meta name="description" content="Le classement Among Us de Team Royale, élu par les votes des membres. Ouverture le 1er janvier à 14h.">
     <title>Classement Among Us — bientôt disponible | Team Royale</title>
     <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./among-us.css">
+    <link rel="stylesheet" href="./among-us.css?v=2">
+    <script>document.write('<script src="./config.js?v=' + Date.now() + '"><\/script>');</script>
+    <script defer src="./among-us.js?v=1"></script>
   </head>
   <body class="among-us-page">
     <div class="page-glow page-glow-one"></div>
@@ -24,8 +26,8 @@
         </nav>
       </header>
 
-      <section class="among-hero" aria-labelledby="among-title">
-        <p class="among-kicker"><span class="signal-dot" aria-hidden="true"></span> NOUVELLE CATÉGORIE · EN DÉVELOPPEMENT</p>
+      <section class="among-hero" id="among-teaser" aria-labelledby="among-title">
+        <p class="among-kicker"><span class="signal-dot" aria-hidden="true"></span> NOUVELLE CATÉGORIE · OUVERTURE LE 1ER JANVIER</p>
         <div class="space-scene" aria-hidden="true">
           <span class="space-star star-one">✦</span>
           <span class="space-star star-two">✧</span>
@@ -43,9 +45,19 @@
           <span class="notice-icon" aria-hidden="true">◷</span>
           <div>
             <p class="notice-label">TRANSMISSION DU VAISSEAU</p>
-            <p class="notice-message">Cette catégorie est actuellement en cours de développement. <strong>Ouverture prévue le 2 janvier.</strong></p>
+            <p class="notice-message"><strong>Ouverture du classement le 1er janvier à 14h.</strong> Le vote commence le 1er janvier à minuit avec la commande <strong>/vote</strong> sur Discord.</p>
+            <p class="countdown" id="countdown" role="timer" aria-label="Temps restant avant l’ouverture"></p>
           </div>
         </aside>
+        <a class="back-link" href="./">← Retour au classement vocal</a>
+      </section>
+
+      <section class="among-results" id="among-results" aria-labelledby="results-title" hidden>
+        <p class="among-kicker"><span class="signal-dot" aria-hidden="true"></span> ÉLU PAR LES MEMBRES</p>
+        <h1 id="results-title">Classement <span>Among Us</span></h1>
+        <p class="vote-summary" id="vote-summary"></p>
+        <p class="vote-status" id="vote-status" role="status">Chargement du classement…</p>
+        <div class="vote-grid" id="vote-grid"></div>
         <a class="back-link" href="./">← Retour au classement vocal</a>
       </section>
 
