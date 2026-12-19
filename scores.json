@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:53:19.362Z",
+  "generatedAt": "2026-12-19T13:58:19.363Z",
   "timezone": "Europe/Paris",
   "members": [
     {
@@ -86,6 +86,12 @@
       }
     },
     {
+      "displayName": "awoks.",
+      "months": {
+        "2026-12": 23138
+      }
+    },
+    {
       "displayName": "Baby blocks",
       "months": {
         "2026-12": 1084034
@@ -95,7 +101,7 @@
       "displayName": "CyBold",
       "months": {
         "2026-11": 96530492,
-        "2026-12": 123403854
+        "2026-12": 123535729
       }
     },
     {
@@ -159,7 +165,7 @@
       "displayName": "Inax06 (Le Tonnerre Mécanique)",
       "months": {
         "2026-11": 81387765,
-        "2026-12": 115397510
+        "2026-12": 115697510
       }
     },
     {
