@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T13:00:01.921Z",
-  "voters": 16,
+  "generatedAt": "2027-01-01T13:06:02.232Z",
+  "voters": 17,
   "questions": [
     {
       "id": "imposteur-solo",
@@ -10,15 +10,15 @@
       "ranking": [
         {
           "names": [
-            "CyBold"
+            "Antho"
           ],
           "votes": 5
         },
         {
           "names": [
-            "Antho"
+            "CyBold"
           ],
-          "votes": 4
+          "votes": 5
         },
         {
           "names": [
@@ -80,15 +80,15 @@
         },
         {
           "names": [
-            "2soliddd",
-            "Antho"
+            "Antho",
+            "Gabriell57"
           ],
-          "votes": 1
+          "votes": 2
         },
         {
           "names": [
-            "Antho",
-            "Gabriell57"
+            "2soliddd",
+            "Antho"
           ],
           "votes": 1
         },
@@ -111,7 +111,7 @@
           "names": [
             "robinDu28"
           ],
-          "votes": 6
+          "votes": 7
         },
         {
           "names": [
@@ -179,7 +179,7 @@
           "names": [
             "2mat20"
           ],
-          "votes": 1
+          "votes": 2
         },
         {
           "names": [
@@ -224,6 +224,12 @@
             "FelixXD"
           ],
           "votes": 1
+        },
+        {
+          "names": [
+            "robinDu28"
+          ],
+          "votes": 1
         }
       ]
     },
@@ -235,15 +241,15 @@
       "ranking": [
         {
           "names": [
-            "Inax06"
+            "CyBold"
           ],
           "votes": 6
         },
         {
           "names": [
-            "CyBold"
+            "Inax06"
           ],
-          "votes": 5
+          "votes": 6
         },
         {
           "names": [
