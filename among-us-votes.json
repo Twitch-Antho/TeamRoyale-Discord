@@ -1,0 +1,395 @@
+{
+  "generatedAt": "2027-01-01T13:00:01.921Z",
+  "voters": 16,
+  "questions": [
+    {
+      "id": "imposteur-solo",
+      "emoji": "🔪",
+      "title": "Meilleur Imposteur solo",
+      "text": "Qui a été le meilleur Imposteur solo ?",
+      "ranking": [
+        {
+          "names": [
+            "CyBold"
+          ],
+          "votes": 5
+        },
+        {
+          "names": [
+            "Antho"
+          ],
+          "votes": 4
+        },
+        {
+          "names": [
+            "Gabriell57"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "_-Unhomfort-_"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "2mat20"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Cluhuit"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Geex"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Nolan ඞ"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "imposteur-duo",
+      "emoji": "👥",
+      "title": "Meilleur duo d'Imposteurs",
+      "text": "Qui a été le meilleur duo d'Imposteurs ?",
+      "ranking": [
+        {
+          "names": [
+            "2mat20",
+            "Antho"
+          ],
+          "votes": 7
+        },
+        {
+          "names": [
+            "Antho",
+            "CyBold"
+          ],
+          "votes": 4
+        },
+        {
+          "names": [
+            "2soliddd",
+            "Antho"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Antho",
+            "Gabriell57"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Antho",
+            "Mespotes"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "pire-imposteur",
+      "emoji": "🤡",
+      "title": "Pire Imposteur",
+      "text": "Qui a été le pire Imposteur ?",
+      "ranking": [
+        {
+          "names": [
+            "robinDu28"
+          ],
+          "votes": 6
+        },
+        {
+          "names": [
+            "Juliana_Kepler22b"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "Nolan ඞ"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "2mat20"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "boozoo"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Fandol"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Gabriell57"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Momo_propre"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "enqueteur",
+      "emoji": "🔍",
+      "title": "Meilleur Crewmate en enquête",
+      "text": "Qui a été le meilleur Crewmate pour les enquêtes ?",
+      "ranking": [
+        {
+          "names": [
+            "Antho"
+          ],
+          "votes": 8
+        },
+        {
+          "names": [
+            "Inax06"
+          ],
+          "votes": 3
+        },
+        {
+          "names": [
+            "2mat20"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Gabriell57"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Geex"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "pire-crewmate",
+      "emoji": "🙈",
+      "title": "Pire Crewmate",
+      "text": "Qui a été le pire Crewmate ?",
+      "ranking": [
+        {
+          "names": [
+            "Nolan ඞ"
+          ],
+          "votes": 6
+        },
+        {
+          "names": [
+            "Juliana_Kepler22b"
+          ],
+          "votes": 5
+        },
+        {
+          "names": [
+            "Gabriell57"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "FelixXD"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "tryhardeur",
+      "emoji": "🔥",
+      "title": "Plus gros tryhardeur",
+      "text": "Qui est le plus gros tryhardeur du Discord ?",
+      "ranking": [
+        {
+          "names": [
+            "Inax06"
+          ],
+          "votes": 6
+        },
+        {
+          "names": [
+            "CyBold"
+          ],
+          "votes": 5
+        },
+        {
+          "names": [
+            "! ♥ LeRDragon🐉"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Gabriell57"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "robinDu28"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "plus-drole",
+      "emoji": "😂",
+      "title": "Le plus drôle en session",
+      "text": "Qui a été le mec le plus drôle dans les sessions ?",
+      "ranking": [
+        {
+          "names": [
+            "Antho"
+          ],
+          "votes": 5
+        },
+        {
+          "names": [
+            "2mat20"
+          ],
+          "votes": 3
+        },
+        {
+          "names": [
+            "Nolan ඞ"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "CyBold"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Juliana_Kepler22b"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Tout le serveur"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "VOTE BLANC (OU MOI)"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "ambiance",
+      "emoji": "🎉",
+      "title": "Meilleure ambiance",
+      "text": "Qui met l'ambiance en partie ?",
+      "ranking": [
+        {
+          "names": [
+            "Antho"
+          ],
+          "votes": 8
+        },
+        {
+          "names": [
+            "2mat20"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "Team Royale"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "chat de proximité"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "CyBold"
+          ],
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "joueur-annee",
+      "emoji": "👑",
+      "title": "Joueur Among Us de l'année",
+      "text": "Qui est le joueur Among Us de l'année ?",
+      "ranking": [
+        {
+          "names": [
+            "Antho"
+          ],
+          "votes": 9
+        },
+        {
+          "names": [
+            "2mat20"
+          ],
+          "votes": 2
+        },
+        {
+          "names": [
+            "CyBold"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "Fandol"
+          ],
+          "votes": 1
+        },
+        {
+          "names": [
+            "personne"
+          ],
+          "votes": 1
+        }
+      ]
+    }
+  ]
+}
