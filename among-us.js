@@ -111,7 +111,7 @@
     const state = Date.now() < CLOSES_AT
       ? "Vote ouvert jusqu’au 31 janvier à 23h59 avec /vote sur Discord"
       : "Vote terminé, classement définitif";
-    summary.textContent = `${plural(data.voters, "votant")} · ${state} · Mis à jour le ${updatedAt}`;
+    summary.textContent = `${state} · Mis à jour le ${updatedAt}`;
     status.hidden = true;
     grid.replaceChildren(...data.questions.map(buildCard));
   }
